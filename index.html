@@ -18,7 +18,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800;900&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body id="top">
@@ -95,8 +95,39 @@
           <span class="tape tape-tl" aria-hidden="true"></span>
           <span class="tape tape-br" aria-hidden="true"></span>
         </div>
-        <img class="hero-sticker" src="https://res.cloudinary.com/bok0xgti/image/upload/v1791529954/IMG_6707_1.webp" width="1929" height="1117"
-             alt="CSC Changsha City 涂鸦字体标志" loading="eager">
+
+        <!-- 手写体装饰签名 + 湘字印章：纯 SVG，透明底，红黑金 -->
+        <svg class="hero-mark" viewBox="0 0 340 120" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="markGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f6e3b4"/>
+              <stop offset=".5" stop-color="#d9b25f"/>
+              <stop offset="1" stop-color="#8d6320"/>
+            </linearGradient>
+            <filter id="markShadow" x="-15%" y="-25%" width="130%" height="160%">
+              <feDropShadow dx="0" dy="2" stdDeviation="3.5" flood-color="#000" flood-opacity=".6"/>
+            </filter>
+          </defs>
+
+          <text x="2" y="72" filter="url(#markShadow)"
+                font-family="'Playfair Display', Georgia, 'Times New Roman', serif"
+                font-style="italic" font-weight="700" font-size="44"
+                fill="url(#markGold)" textLength="244" lengthAdjust="spacingAndGlyphs">Changsha City</text>
+
+          <path d="M2 90 C 58 83 148 84 218 92 C 146 98 56 99 2 90 Z" fill="#d93a34" opacity=".92"/>
+          <path d="M14 100 C 72 96 138 96 192 101" fill="none" stroke="#d93a34"
+                stroke-width="1.4" stroke-linecap="round" opacity=".4"/>
+
+          <g transform="rotate(-7 296 90)">
+            <rect x="274" y="68" width="44" height="44" rx="5" fill="#a3221f"/>
+            <rect x="278" y="72" width="36" height="36" rx="3" fill="none"
+                  stroke="#f4efe6" stroke-opacity=".5" stroke-width="1.2"/>
+            <text x="296" y="100" text-anchor="middle"
+                  font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif"
+                  font-size="24" font-weight="600" fill="#f4efe6">湘</text>
+          </g>
+        </svg>
+
         <figcaption class="hero-caption">Xiang River · <span lang="zh-CN">长沙</span> · 0731</figcaption>
       </figure>
     </div>
@@ -630,11 +661,98 @@
 
         <article class="product">
           <span class="product-badge">新品</span>
-          <img class="product-img product-img--logo" src="https://res.cloudinary.com/bok0xgti/image/upload/v1791529954/IMG_6707_1.webp" width="1929" height="1117" loading="lazy" alt="CSC 经典 Logo Tee">
-          <h3 class="product-name">CSC Classic Logo Tee</h3>
-          <p class="product-desc" lang="zh-CN">纯黑重磅棉 · 金色涂鸦印花</p>
+
+          <!-- 商品效果图：纯 SVG 绘制，无外部图片 -->
+          <div class="product-art">
+            <svg viewBox="0 0 400 400" role="img"
+                 aria-label="CSC 手写体黑色短袖 T 恤效果图，胸口印金色手写 CSC 与红色笔刷">
+              <defs>
+                <radialGradient id="teeBg" cx="50%" cy="38%" r="76%">
+                  <stop offset="0" stop-color="#2c2c31"/>
+                  <stop offset="1" stop-color="#0e0e10"/>
+                </radialGradient>
+                <linearGradient id="teeFabric" x1="0.2" y1="0" x2="0.6" y2="1">
+                  <stop offset="0" stop-color="#303036"/>
+                  <stop offset=".5" stop-color="#1d1d21"/>
+                  <stop offset="1" stop-color="#131316"/>
+                </linearGradient>
+                <linearGradient id="teeRim" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/>
+                  <stop offset=".45" stop-color="#ffffff" stop-opacity=".04"/>
+                  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="teeGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f6e3b4"/>
+                  <stop offset=".5" stop-color="#d9b25f"/>
+                  <stop offset="1" stop-color="#8d6320"/>
+                </linearGradient>
+                <linearGradient id="teeFold" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity=".055"/>
+                  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+                </linearGradient>
+                <filter id="teeShadow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="9"/>
+                </filter>
+              </defs>
+
+              <rect width="400" height="400" fill="url(#teeBg)"/>
+              <ellipse cx="200" cy="356" rx="104" ry="16" fill="#000" opacity=".6" filter="url(#teeShadow)"/>
+
+              <!-- 衣身 -->
+              <path d="M184 84 L130 94 C116 98 106 106 100 118 L74 176 C71 184 74 191 82 194
+                       L108 202 C116 205 123 201 126 193 L134 168 L134 346
+                       C134 353 138 356 145 356 L255 356 C262 356 266 353 266 346
+                       L266 168 L274 193 C277 201 284 205 292 202 L318 194
+                       C326 191 329 184 326 176 L300 118 C294 106 284 98 270 94 L216 84
+                       C212 96 207 102 200 102 C193 102 188 96 184 84 Z"
+                    fill="url(#teeFabric)"/>
+              <path d="M184 84 L130 94 C116 98 106 106 100 118 L74 176 C71 184 74 191 82 194
+                       L108 202 C116 205 123 201 126 193 L134 168 L134 346
+                       C134 353 138 356 145 356 L255 356 C262 356 266 353 266 346
+                       L266 168 L274 193 C277 201 284 205 292 202 L318 194
+                       C326 191 329 184 326 176 L300 118 C294 106 284 98 270 94 L216 84
+                       C212 96 207 102 200 102 C193 102 188 96 184 84 Z"
+                    fill="none" stroke="url(#teeRim)" stroke-width="1.4"/>
+
+              <!-- 领口罗纹 -->
+              <path d="M188 86 C192 96 196 100 200 100 C204 100 208 96 212 86"
+                    fill="none" stroke="#0a0a0c" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+              <path d="M190 87 C194 95 197 98 200 98 C203 98 206 95 210 87"
+                    fill="none" stroke="rgba(244,239,230,.16)" stroke-width="1.1" stroke-linecap="round"/>
+
+              <!-- 布料高光 / 褶皱 -->
+              <path d="M138 176 L138 350 L148 350 L148 176 Z" fill="url(#teeFold)"/>
+              <path d="M252 176 L252 350 L262 350 L262 176 Z" fill="url(#teeFold)"/>
+              <path d="M84 180 C96 186 108 190 118 193" fill="none" stroke="rgba(244,239,230,.11)" stroke-width="1.1"/>
+              <path d="M316 180 C304 186 292 190 282 193" fill="none" stroke="rgba(244,239,230,.11)" stroke-width="1.1"/>
+              <path d="M136 349 L264 349" stroke="rgba(0,0,0,.55)" stroke-width="2"/>
+
+              <!-- 胸口印花：手写体 CSC + 红色笔刷 + 两行小字 -->
+              <text x="200" y="196" text-anchor="middle"
+                    font-family="Montserrat, Arial, sans-serif" font-size="7.4" letter-spacing="2.4"
+                    fill="#a8a294">CHANGSHA CITY</text>
+
+              <text x="200" y="236" text-anchor="middle"
+                    font-family="'Playfair Display', Georgia, serif" font-style="italic" font-weight="700"
+                    font-size="44" fill="url(#teeGold)" textLength="100" lengthAdjust="spacingAndGlyphs">CSC</text>
+
+              <path d="M150 243 C 172 239 228 239 250 244 C 228 248 172 248 150 243 Z" fill="#d93a34"/>
+
+              <text x="200" y="264" text-anchor="middle"
+                    font-family="Montserrat, Arial, sans-serif" font-size="6.8" letter-spacing="2"
+                    fill="#8b8579">EST. 2007 · 0731</text>
+
+              <!-- 下摆织标 -->
+              <rect x="148" y="338" width="15" height="8" rx="1.2" fill="#e8e2d4" opacity=".45"/>
+              <rect x="150" y="340" width="11" height="1" fill="#7a7468" opacity=".8"/>
+              <rect x="150" y="343" width="8" height="1" fill="#7a7468" opacity=".8"/>
+            </svg>
+          </div>
+
+          <h3 class="product-name">CSC 手写体 Tee · 黑金</h3>
+          <p class="product-desc" lang="zh-CN">纯黑重磅棉 · 金色手写印花 · 红色笔刷细节</p>
           <div class="product-foot">
-            <span class="price">¥199</span>
+            <span class="price">¥229</span>
             <a class="btn btn-mini btn-solid" href="#checkout">Buy Now</a>
           </div>
         </article>

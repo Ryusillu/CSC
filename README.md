@@ -34,7 +34,11 @@ CSC/
 
 所以页面里**没有任何 `assets/…` 的图片路径**，`assets/` 只是原始素材的本地备份。
 所有图片链接都在 `index.html` 里，以 `https://res.cloudinary.com/bok0xgti/image/upload/`
-开头，共 16 张、46 处引用（含画廊里"点开看原图"的链接和 `og:image`）。
+开头，共 15 张、44 处引用（含画廊里"点开看原图"的链接和 `og:image`）。
+
+> 另有 2 处画面是**直接用手写的 SVG 画出来的**，不占图片、也不需要上传：
+> 首屏右下角的「Changsha City」手写体签名 + 湘字印章，以及 MERCH 里那件 T 恤的效果图。
+> 好处是随时能改颜色、放大不糊、文件只有几 KB。
 
 想换成自己的 Cloudinary 账号，改 `index.html` 里这个前缀即可（或直接搜 `res.cloudinary.com` 全局替换）。
 
